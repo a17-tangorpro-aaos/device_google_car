@@ -26,6 +26,12 @@ PRODUCT_PRODUCT_PROPERTIES += \
     ro.adb.secure=0
 endif
 
+# Configure AAudio MMAP/NOIRQ data path
+#1 is AAUDIO_POLICY_NEVER so it will not try MMAP
+#2 is AAUDIO_POLICY_AUTO so it will try MMAP then fallback to Legacy path
+PRODUCT_PROPERTY_OVERRIDES := $(filter-out aaudio.mmap_policy=%,$(PRODUCT_PROPERTY_OVERRIDES))
+PRODUCT_PROPERTY_OVERRIDES += aaudio.mmap_policy=1
+
 PRODUCT_PACKAGES += \
     librs_jni
 
