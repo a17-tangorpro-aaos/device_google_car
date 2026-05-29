@@ -14,7 +14,6 @@
 # limitations under the License.
 #
 
-PRODUCT_PACKAGES_DEBUG := HideAppsTangorproCarExt
 PRODUCT_PACKAGE_OVERLAYS := device/google_car/tangorpro_car/overlay
 # Enable GPS if TANGORPRO_CAR_ENABLE_GPS is set to true
 ifneq ($(TANGORPRO_CAR_ENABLE_GPS), true)
