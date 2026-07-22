@@ -63,6 +63,7 @@ PRODUCT_PRODUCT_PROPERTIES += \
         persist.rcs.supported=0 \
         persist.eab.supported=0
 
+ifneq ($(GOOGLE_CAR_USE_INITRC_BT_PROFILES), true)
 # Explicitly disable support for some Bluetooth profiles included in base phone builds
 PRODUCT_PRODUCT_PROPERTIES += \
         bluetooth.profile.asha.central.enabled=false \
@@ -97,4 +98,5 @@ PRODUCT_PRODUCT_PROPERTIES += \
         bluetooth.profile.vcp.controller.enabled=false \
         bluetooth.profile.hap.client.enabled=false \
         bluetooth.profile.ccp.server.enabled=false
+endif
 endif
