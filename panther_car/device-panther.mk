@@ -382,8 +382,7 @@ PRODUCT_PRODUCT_PROPERTIES += \
     ro.support_hide_display_cutout=true
 
 PRODUCT_PACKAGES += \
-    NoCutoutOverlay \
-    AvoidAppsInCutoutOverlay
+    NoCutoutOverlay
 
 # SKU specific RROs
 PRODUCT_PACKAGES += \
