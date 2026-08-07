@@ -14,10 +14,10 @@
 # limitations under the License.
 #
 
-PRODUCT_PACKAGE_OVERLAYS := device/google_car/tangorpro_car/overlay
+PRODUCT_PACKAGE_OVERLAYS += device/google_car/tangorpro_car/overlay
 # Enable GPS if TANGORPRO_CAR_ENABLE_GPS is set to true
 ifneq ($(TANGORPRO_CAR_ENABLE_GPS), true)
-PRODUCT_COPY_FILES := device/google_car/tangorpro_car/unavailable_features.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/unavailable_features_tangorpro_car.xml
+PRODUCT_COPY_FILES += device/google_car/tangorpro_car/unavailable_features.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/unavailable_features_tangorpro_car.xml
 endif
 
 include device/google_car/tangorpro_car/common_build_flags.mk
