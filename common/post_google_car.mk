@@ -87,6 +87,12 @@ PRODUCT_PRODUCT_PROPERTIES += \
         bluetooth.profile.vcp.controller.enabled=true \
         bluetooth.profile.hap.client.enabled=false \
         bluetooth.profile.ccp.server.enabled=false
+
+# Devices not explicitly listed in the allowlist will default to classic audio
+# Bypass the allowlist to default to LE Audio for all devices
+PRODUCT_PRODUCT_PROPERTIES += \
+        persist.bluetooth.leaudio.bypass_allow_list=true
+
 else ifneq ($(GOOGLE_CAR_USE_PHONE_BT_PROFILE), true)
 PRODUCT_PRODUCT_PROPERTIES += \
         bluetooth.profile.bap.broadcast.assist.enabled=false \
