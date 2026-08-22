@@ -18,4 +18,5 @@
 -->
 <resources>
     <integer name="def_user_rotation">0</integer>
+    <bool name="def_wake_gesture_enabled">false</bool>
 </resources>

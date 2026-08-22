@@ -20,4 +20,10 @@
     <!-- Whether the device is voice capable; if true, the UI will present
          voice-capability related features, and ROLE_DIALER will be available. -->
     <bool name="config_voice_capable">true</bool>
+
+    <!-- Control whether the single tap gesture is enabled by default. -->
+    <bool name="config_dozeTapGestureEnabled">false</bool>
+
+    <!-- Control whether the double tap gesture is enabled by default. -->
+    <bool name="config_dozeDoubleTapGestureEnabled">false</bool>
 </resources>
