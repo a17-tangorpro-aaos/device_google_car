@@ -26,4 +26,7 @@
 
     <!-- Control whether the double tap gesture is enabled by default. -->
     <bool name="config_dozeDoubleTapGestureEnabled">false</bool>
+
+    <!-- Default to Dark Mode (UiModeManager.MODE_NIGHT_YES = 2) for AAOS UI and CarLatinIME. -->
+    <integer name="config_defaultNightMode">2</integer>
 </resources>
