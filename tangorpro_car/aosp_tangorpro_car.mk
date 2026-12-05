@@ -54,12 +54,18 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_COPY_FILES += \
     device/google_car/tangorpro_car/disable_secretkeeper.rc:$(TARGET_COPY_OUT_PRODUCT)/etc/init/disable_secretkeeper.rc \
-    device/google_car/tangorpro_car/car_audio_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/car_audio_configuration.xml
+    device/google_car/tangorpro_car/car_audio_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/car_audio_configuration.xml \
+    device/google_car/tangorpro_car/NVTCapacitiveTouchScreen.idc:$(TARGET_COPY_OUT_PRODUCT)/usr/idc/NVTCapacitiveTouchScreen.idc \
+    device/google_car/tangorpro_car/NVTCapacitivePen.idc:$(TARGET_COPY_OUT_PRODUCT)/usr/idc/NVTCapacitivePen.idc \
+    device/google_car/tangorpro_car/USI_Stylus.idc:$(TARGET_COPY_OUT_PRODUCT)/usr/idc/USI_Stylus.idc
 
 # Enable AAOS Dynamic Audio Routing
 PRODUCT_PROPERTY_OVERRIDES += \
     ro.car.audio.useDynamicRouting=true \
     ro.car.audio.hw.audiocontrol=true
 
-PRODUCT_PRODUCT_PROPERTIES += persist.sys.disable_rescue=true
-PRODUCT_PRODUCT_PROPERTIES += persist.sys.rescue_level=0
+PRODUCT_PRODUCT_PROPERTIES += \
+    persist.sys.disable_rescue=true \
+    persist.sys.rescue_level=0 \
+    ro.sf.lcd_density=220 \
+    ro.surface_flinger.primary_display_orientation=ORIENTATION_270
